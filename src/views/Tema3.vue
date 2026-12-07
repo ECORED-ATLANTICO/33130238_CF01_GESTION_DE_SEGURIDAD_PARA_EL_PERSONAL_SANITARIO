@@ -368,8 +368,8 @@
               figure
                 img(src="@/assets/curso/tema3/img28.png", data-aos="fade-right").w-md-50.mx-md-auto.ml-25
             .col-lg-6.order-1.order-lg-2.p-4.p-lg-4
-              h4 ¿Sabías que?
-              p(data-aos="fade-left").mb-4 Lo invitamos a escuchar el siguiente Pódcast: 
+              //- h4 ¿Sabías que?
+              //- p(data-aos="fade-left").mb-4 Lo invitamos a escuchar el siguiente Pódcast: 
               TarjetaAudio.color-acento-contenido.bg-color-white.mb-0(
                 texto="Conocer, reducir y responder"
                 tiempo
@@ -380,7 +380,7 @@
         .container.h-100
           .row.align-content-center.bg-color-c1.mb-0.p-3.br-15.h-100
             .col-lg-12
-              p.mb-2 Ir al pódcast: «Conocer, reducir y responder» y analice cómo un equipo sanitario relaciona los tres procesos antes, durante y después de una jornada extramural.
+              p.mb-2 Consulte el pódcast: «Conocer, reducir y responder» y analice cómo un equipo sanitario relaciona los tres procesos antes, durante y después de una jornada extramural.
               p.mb-0 Al finalizar, podrá identificar acciones de conocimiento, de reducción y de preparación o respuesta y será capaz de identificar qué condición atiende cada acción y quién debe participar para hacerla posible.
 
 </template>

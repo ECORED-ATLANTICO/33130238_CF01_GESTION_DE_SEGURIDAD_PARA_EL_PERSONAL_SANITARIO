@@ -36,7 +36,7 @@ export default {
       {
         nombreRuta: 'tema1',
         numero: '1',
-        titulo: 'Fundamentos de gestión del riesgo',
+        titulo: 'Fundamentos de la gestión del riesgo',
         desarrolloContenidos: true,
         subMenu: [
           {
@@ -243,7 +243,7 @@ export default {
       {
         icono: 'fas fa-file-pdf',
         titulo: 'Descargar PDF',
-        download: 'downloads/material.zip',
+        download: 'downloads/33130238_CF01-CFA.zip',
       },
       {
         icono: 'fas fa-download',
@@ -372,7 +372,7 @@ export default {
     },
     {
       referencia:
-        'Organización Internacional del Trabajo, Consejo Internacional de Enfermeras, Organización Mundial de la Salud, & Internacional de Servicios Públicos. (2005). Framework guidelines for addressing workplace violence in the health sector: The training manual. International Labour Office.',
+        'Organización Internacional del Trabajo, Consejo Internacional de Enfermeras, Organización Mundial de la Salud, & Internacional de Servicios Públicos. (2005). <em>Framework guidelines for addressing workplace violence in the health sector: The training manual</em>. International Labour Office.',
       link: 'https://www.ilo.org/sites/default/files/wcmsp5/groups/public/%40ed_protect/%40protrav/%40safework/documents/instructionalmaterial/wcms_108542.pdf',
     },
   ],
@@ -397,6 +397,11 @@ export default {
       titulo: 'CONTENIDO INSTRUCCIONAL',
       autores: [
         {
+          nombre: 'Paola Andrea Elejalde Vidal',
+          cargo: 'Instructora CSS',
+          centro: 'Centro de Servicios de Salud - Regional Antioquia',
+        },
+        {
           nombre: 'María Fernanda Morales Angulo',
           cargo: 'Evaluadora instruccional',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
@@ -407,8 +412,8 @@ export default {
       titulo: 'DISEÑO Y DESARROLLO DE RECURSOS EDUCATIVOS DIGITALES',
       autores: [
         {
-          nombre: 'Carmen Alicia Martínez Torres',
-          cargo: 'Diseñadora de contenidos digitales',
+          nombre: 'Andrés Felipe Herrera Roldan',
+          cargo: 'Diseñador de contenidos digitales',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
@@ -442,13 +447,13 @@ export default {
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
-          nombre: 'Luis Gabriel Urueta',
-          cargo: 'Validador y vinculador de recursos educativos digitales',
+          nombre: 'Laura Daniela Burgos Rueda',
+          cargo: 'Validadora y vinculadora de recursos educativos digitales',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
-          nombre: 'Laura Daniela Burgos Rueda',
-          cargo: 'Validadora y vinculadora de recursos educativos digitales',
+          nombre: 'Gabriel Urueta',
+          cargo: 'Validador y vinculador de recursos educativos digitales',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
       ],

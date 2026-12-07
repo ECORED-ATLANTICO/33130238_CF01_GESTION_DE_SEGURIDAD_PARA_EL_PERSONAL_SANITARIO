@@ -251,6 +251,7 @@
           .col-lg-2.d-none.d-lg-block.p-0
             img(src='@/assets/curso/tema2/img11.png', alt='').w-75
 
+      h4.mb-4 El registro sería:
 
       .row.mb-lg-5.mb-5.justify-content-center.align-items-center
         .col-lg-4.col-md-8.mb-4.mb-lg-0.order-1.order-lg-1
@@ -287,7 +288,7 @@
               .tarjeta.p-lg-4.p-3.h-100.mb-0
                 .row.align-items-center.justify-content-center
                   .col-lg-12
-                    p.mb-0 #[b Recursos de protección:] atención prioritaria (A).Presenta limitaciones en el acceso o disponibilidad de recursos de protección y requiere apoyo oportuno.
+                    p.mb-0 #[b Recursos de protección:] atención prioritaria (A). Presenta limitaciones en el acceso o disponibilidad de recursos de protección y requiere apoyo oportuno.
 
 
     .row.mb-lg-4.mb-4.justify-content-center.align-items-center
@@ -480,7 +481,7 @@
       .col-lg-8.order-2.order-lg-1.mb-0.mb-lg-0
         AcordionA(tipo="a" clase-tarjeta="tarjeta bg-color-02" data-aos="zoom-in").mb-0
           .tarjeta(titulo="Reconozca su activación")
-            p.mb-0.ms-lg-5 Observe cambios en su cuerpo, atención o forma de comunicarte. Identificarlos permite reconocer una necesidad de preparación o apoyo.
+            p.mb-0.ms-lg-5 Observe cambios en su cuerpo, atención o forma de comunicarse. Identificarlos permite reconocer una necesidad de preparación o apoyo.
 
           .tarjeta(titulo="Respire cuando sea seguro")
             p.mb-0.ms-lg-5 Utilice una respiración suave y pausada cuando las condiciones permitan hacerlo. Mantenga la atención sobre el entorno y las medidas de protección.
@@ -489,7 +490,7 @@
             p.mb-0.ms-lg-5 Reconozca qué observa y qué está interpretando. Una expresión amenazante es información que requiere atención; no debe descartarse como una percepción sin fundamento.
 
           .tarjeta(titulo="Use autoinstrucciones")
-            p.mb-0.ms-lg-5 Seleccione una indicación vinculada al procedimiento: observar, comunicar o solicitar apoyo. Evita mensajes que te lleven a permanecer en una situación insegura.
+            p.mb-0.ms-lg-5 Seleccione una indicación vinculada al procedimiento: observar, comunicar o solicitar apoyo. Evite mensajes que lo lleven a permanecer en una situación insegura.
 
           .tarjeta(titulo="Practique con su equipo")
             p.mb-0.ms-lg-5 Ensaye la comunicación y la selección de medidas mediante situaciones guiadas y seguras. Utilice los resultados para definir qué necesita fortalecerse.

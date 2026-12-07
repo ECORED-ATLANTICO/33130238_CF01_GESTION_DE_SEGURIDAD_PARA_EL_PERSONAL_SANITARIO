@@ -54,7 +54,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Identifica la Resolución 4481 de 2012 como referente del Manual de Misión Médica y de su emblema.',
+            'Identifica la Resolución 4481 de 2012 como referente del Manual de Misión Médica y de su emblema.',
           mensaje_incorrecto:
             'Revise el marco normativo: la Resolución 4481 de 2012 adopta el Manual de Misión Médica y regula su emblema.',
         },
@@ -123,7 +123,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Relaciona el riesgo con la posibilidad de daños y con las condiciones que pueden favorecerlos o reducirlos.',
+            'Relaciona el riesgo con la posibilidad de daños y con las condiciones que pueden favorecerlos o reducirlos.',
           mensaje_incorrecto:
             'Revise la diferencia entre riesgo y daño ocurrido. Para valorar el riesgo, necesitas relacionar amenazas, vulnerabilidades, capacidades y contexto.',
         },
@@ -189,7 +189,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Reconoce una necesidad de preparación y comunicación. Su fortalecimiento requiere orientación y mecanismos institucionales disponibles.',
+            'Reconoce una necesidad de preparación y comunicación. Su fortalecimiento requiere orientación y mecanismos institucionales disponibles.',
           mensaje_incorrecto:
             'Revise la vulnerabilidad individual: necesita conocer cómo solicitar apoyo y contar con canales institucionales accesibles para hacerlo.',
         },
@@ -259,7 +259,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Identifica una estrategia de autorregulación que ayuda a revisar interpretaciones y orientar la actuación, sin sustituir las medidas de protección.',
+            'Identifica una estrategia de autorregulación que ayuda a revisar interpretaciones y orientar la actuación, sin sustituir las medidas de protección.',
           mensaje_incorrecto:
             'Reconoce la emoción y contrasta tu interpretación con los hechos. Estas estrategias apoyan la autorregulación; no garantizan la seguridad ni reemplazan el apoyo institucional.',
         },
@@ -328,7 +328,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Relaciona la identificación y el análisis de las condiciones con el conocimiento del riesgo, que orienta las medidas posteriores.',
+            'Relaciona la identificación y el análisis de las condiciones con el conocimiento del riesgo, que orienta las medidas posteriores.',
           mensaje_incorrecto:
             'Revisa el propósito de la actuación: al analizar antecedentes y condiciones, fortaleces el conocimiento del riesgo; todavía no estás ejecutando los controles.',
         },
@@ -396,7 +396,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Identifica una afectación posible a la continuidad de la atención. Al anticiparla, no la presentas como un daño ya ocurrido.',
+            'Identifica una afectación posible a la continuidad de la atención. Al anticiparla, no la presentas como un daño ya ocurrido.',
           mensaje_incorrecto:
             'Diferencia los campos: la interrupción de la atención es una consecuencia posible; la amenaza, la vulnerabilidad y la respuesta cumplen funciones distintas.',
         },
@@ -469,7 +469,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Reconoce que los cambios del contexto requieren actualizar la valoración y verificar las medidas antes de decidir sobre la actividad.',
+            'Reconoce que los cambios del contexto requieren actualizar la valoración y verificar las medidas antes de decidir sobre la actividad.',
           mensaje_incorrecto:
             'Revise el carácter dinámico del riesgo: necesita analizar las nuevas condiciones y comprobar las medidas antes de mantener, ajustar o reprogramar la jornada.',
         },
@@ -543,7 +543,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Justifica la intervención previa por las condiciones pendientes. Esta prioridad orienta acciones y no autoriza automáticamente el desplazamiento.',
+            'Justifica la intervención previa por las condiciones pendientes. Esta prioridad orienta acciones y no autoriza automáticamente el desplazamiento.',
           mensaje_incorrecto:
             'Revise las prioridades: antes de la actividad necesita fortalecer y verificar las condiciones identificadas. Corresponde intervención previa, sin autorización automática para desplazarte.',
         },
@@ -612,7 +612,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Reconoce que el documento requiere preparación: necesitas conocer las responsabilidades y comprobar que los recursos puedan utilizarse.',
+            'Reconoce que el documento requiere preparación: necesitas conocer las responsabilidades y comprobar que los recursos puedan utilizarse.',
           mensaje_incorrecto:
             'Revise los fundamentos del plan: su existencia no demuestra capacidad de respuesta. Necesitas funciones conocidas, comunicación y recursos disponibles y comprobados.',
         },
@@ -682,7 +682,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Selecciona escucha activa y comunicación clara. Su aplicación depende de la seguridad y no implica aceptar amenazas ni garantizar resultados.',
+            'Selecciona escucha activa y comunicación clara. Su aplicación depende de la seguridad y no implica aceptar amenazas ni garantizar resultados.',
           mensaje_incorrecto:
             'Revise la desescalación: escucha y comunica lo que conoces y puedes gestionar. Si cambian las condiciones de seguridad, necesitas priorizar la protección.',
         },

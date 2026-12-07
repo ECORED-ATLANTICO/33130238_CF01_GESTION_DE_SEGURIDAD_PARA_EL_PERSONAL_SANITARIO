@@ -5,7 +5,7 @@
     .titulo-principal.color-acento-contenido
       .titulo-principal__numero
         span 1
-      h1 Fundamentos de gestión del riesgo
+      h1 Fundamentos de la gestión del riesgo
 
     .bg-full-width.bg-fondo-1
       .px-lg-0.py-lg-0.px-0.py-0
@@ -217,23 +217,23 @@
             tbody
               tr
                 td Reconocer
-                td Contexto y posibles amenazas
+                td Contexto y posibles amenazas.
                 td Identificar señales, situaciones o conductas que puedan afectar al personal sanitario.
               tr
                 td Analizar
-                td Vulnerabilidades y capacidades
+                td Vulnerabilidades y capacidades.
                 td Establecer condiciones que aumentan o disminuyen la exposición frente a la amenaza.
               tr
                 td Valorar
-                td Nivel y posibles consecuencias del riesgo
+                td Nivel y posibles consecuencias del riesgo.
                 td Determinar la relevancia del riesgo para orientar la toma de decisiones.
               tr
                 td Actuar
-                td Medidas de prevención, mitigación y respuesta
+                td Medidas de prevención, mitigación y respuesta.
                 td Implementar acciones acordes con el contexto y el riesgo identificado.
               tr
                 td Revisar
-                td Cambios en las condiciones
+                td Cambios en las condiciones.
                 td Actualizar el análisis cuando cambien las amenazas, vulnerabilidades o capacidades.
 
 

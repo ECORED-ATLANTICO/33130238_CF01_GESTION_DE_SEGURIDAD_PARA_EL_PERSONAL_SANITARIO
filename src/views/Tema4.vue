@@ -37,7 +37,7 @@
           .row.align-items-center.bg-color-02.mb-3.p-3.br-15
             .col-lg-12
               p.mb-0 Estas condiciones pueden modificarse. Su identificación debe acompañarse de acciones que permitan fortalecer la capacidad institucional y comprobar los resultados.
-        p.mb-0 El SG-SST proporciona un marco para organizar responsabilidades, recursos y acciones de prevención. En el ámbito de la Misión Médica, el Manual adoptado mediante la Resolución 4481 de 2012 también establece deberes de protección para los gerentes o directores de las instituciones comprendidas en su apartado 2.3, entre ellos la capacitación y la aplicación del Manual. <br>Para organizar el análisis, este componente considera seis componentes institucionales.
+        p.mb-0 El SG-SST proporciona un marco para organizar responsabilidades, recursos y acciones de prevención. En el ámbito de la Misión Médica, el Manual adoptado mediante la Resolución 4481 de 2012 también establece deberes de protección para los gerentes o directores de las instituciones, entre ellos la capacitación y la aplicación del Manual. <br>Para organizar el análisis, este componente considera seis componentes institucionales.
 
     .row.mb-5.justify-content-center.align-items-center
       .col-lg-10

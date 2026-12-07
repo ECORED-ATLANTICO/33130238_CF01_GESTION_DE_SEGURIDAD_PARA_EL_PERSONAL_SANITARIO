@@ -53,7 +53,7 @@
             thead
               tr
                 th Situación identificada
-                th ¿Qué puede observarse?
+                th ¿Qué puede identificarse?
                 th Elemento que requiere análisis
             tbody
               tr

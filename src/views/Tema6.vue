@@ -32,13 +32,11 @@
             .py-3.py-md-4.px-4(titulo="Prevención")
               .row.align-items-center.mb-0.p-4
                 .col-lg-12
-                  h4.mb-3 Prevención.
                   p.mb-0 La prevención comprende las acciones orientadas a evitar la aparición de nuevas condiciones de riesgo. Utiliza la información disponible para organizar las actividades, identificar posibles amenazas y establecer controles anticipados que eviten exposiciones innecesarias. Incluye la planificación de las actividades, la revisión de las condiciones del entorno y la definición de procedimientos seguros.
 
-            .py-3.py-md-4.px-4(titulo="Mitigación.")
+            .py-3.py-md-4.px-4(titulo="Mitigación")
               .row.align-items-center.mb-0.p-4
                 .col-lg-12
-                  h4.mb-3 Mitigación.
                   p.mb-0 La mitigación comprende las acciones dirigidas a disminuir las condiciones de riesgo existentes o limitar sus posibles consecuencias. Busca reducir la exposición, fortalecer las capacidades de respuesta y establecer medidas de protección frente a situaciones que no pueden eliminarse por completo. Incluye el mejoramiento de los procedimientos, la disponibilidad de recursos, el fortalecimiento de los mecanismos de comunicación y la coordinación de apoyos institucionales.
 
     .row.justify-content-center.mb-5
@@ -167,7 +165,7 @@
           .container
             .row.align-items-center.bg-color-05.mb-3.p-3.br-15
               .col-lg-12
-                p.mb-0 Se utilizan las categorías preparación comprobada (F) , preparación parcial (P) y atención prioritaria (A). Cuando falta información, se registra no verificado (NV).
+                p.mb-0 Se utilizan las categorías preparación comprobada (F), preparación parcial (P) y atención prioritaria (A). Cuando falta información, se registra no verificado (NV).
 
           p.mb-0 Su aplicación comprende cinco acciones:
 
@@ -178,35 +176,35 @@
               .col-lg-auto
                 img.d-none.d-lg-flex(src="@/assets/curso/tema6/img12.png", style="max-width: 75px").mx-auto
               .col-lg
-                p.mb-0 Precisar el escenario: identificar la actividad y sus condiciones.
+                p.mb-0 <b>Precisar el escenario:</b> identificar la actividad y sus condiciones.
         .col-lg-4.col-md-6.p-2
           .container.h-100
             .row.align-items-center.bg-color-02.mb-0.br-15.p-3.h-100
               .col-lg-auto
                 img.d-none.d-lg-flex(src='@/assets/curso/tema6/img13.png' alt='')
               .col-lg
-                p.mb-0 Reconocer la amenaza: describir qué podría afectar al personal.
+                p.mb-0 <b>Reconocer la amenaza:</b> describir qué podría afectar al personal.
         .col-lg-4.col-md-6.p-2
           .container.h-100
             .row.align-items-center.bg-color-02.mb-0.br-15.p-3.h-100
               .col-lg-auto
                 img.d-none.d-lg-flex(src='@/assets/curso/tema6/img14.png' alt='')
               .col-lg
-                p.mb-0 Comprobar la preparación: revisar las variables mediante evidencias.
+                p.mb-0 <b>Comprobar la preparación:</b> revisar las variables mediante evidencias.
         .col-lg-4.col-md-6.p-2
           .container.h-100
             .row.align-items-center.bg-color-02.mb-0.br-15.p-3.h-100
               .col-lg-auto
                 img.d-none.d-lg-flex(src='@/assets/curso/tema6/img15.png' alt='')
               .col-lg
-                p.mb-0 Registrar los hallazgos: explicar qué se observó y qué categoría corresponde.
+                p.mb-0 <b>Registrar los hallazgos:</b> explicar qué se observó y qué categoría corresponde.
         .col-lg-4.col-md-12.p-2
           .container.h-100
             .row.align-items-center.bg-color-02.mb-0.br-15.p-3.h-100
               .col-lg-auto
                 img.d-none.d-lg-flex(src='@/assets/curso/tema6/img16.png' alt='')
               .col-lg
-                p.mb-0 Definir el fortalecimiento: establecer acciones, responsables y verificación.
+                p.mb-0 <b>Definir el fortalecimiento:</b> establecer acciones, responsables y verificación.
 
       .row.justify-content-center.mb-5
         .col-lg-12
@@ -304,6 +302,11 @@
             p.mb-0.ms-lg-5 Corresponde cuando las medidas están comprobadas y no se identifica una condición que exija protección inmediata o intervención previa pendiente. Se mantiene seguimiento y se revisan los cambios.
             p.mb-0.ms-lg-5 Estas prioridades son criterios didácticos de actuación. No representan puntuaciones ni niveles numéricos de riesgo y no constituyen una autorización automática.
 
+    //- .row.justify-content-center.mb-5
+    //-   .col-lg-12
+    //-     .bg-color-04.br-20.p-3
+    //-       p.mb-0.text-center Estas prioridades son criterios didácticos de actuación. No representan puntuaciones ni niveles numéricos de riesgo y no constituyen una autorización automática.
+
 
 
 
@@ -318,9 +321,9 @@
               .row.justify-content-between.align-items-center.p-3
                 .col.mb-3.mb-sm-0.text-white
                   h4.mb-1 Caso - Del hallazgo a la decisión
-                  p.mb-0 Una jornada extramural enfrenta una restricción de paso, comunicación sin verificar y falta de claridad sobre el apoyo disponible. Lo invitamos a analizar el caso anexo, identificar las amenazas y vulnerabilidades, relacionar las posibles consecuencias y proponer acciones verificables. Apóyese en el formato de matriz y consulta el ejemplo resuelto para contrastar tus decisiones.
+                  p.mb-0 Una jornada extramural enfrenta una restricción de paso, comunicación sin verificar y falta de claridad sobre el apoyo disponible. Lo invitamos a analizar el caso anexo, identificar las amenazas y vulnerabilidades, relacionar las posibles consecuencias y proponer acciones verificables. Apóyese en el formato de matriz y consulte el ejemplo resuelto para contrastar sus decisiones.
                 .col-sm-auto
-                  a.boton.color-acento-botones.text-dark(:href="'https://www.freepik.es/icono/reproductor-video_1324244#fromView=search&page=1&position=3&uuid=2552c347-c94b-4710-a77e-0bd62f345dc5'" target="_blank")
+                  a.boton.color-acento-botones.text-dark(:href="obtenerLink('/downloads/Anexos/Anexo1_del_hallazgo_a_la_decision.pdf')" target="_blank")
                     span Ir al recurso
                     // i.fas.fa-file-download
 
@@ -449,8 +452,8 @@
               .col
                 .row.justify-content-between.align-items-center.p-3
                   .col.mb-3.mb-sm-0.text-white
-                    h4.mb-1 Manual de misión médica
-                    p.mb-0 El Manual de Misión Médica incluye un formato para reportar infracciones e incidentes. Su utilización debe articularse con los procedimientos y canales vigentes de la institución y del territorio..
+                    h4.mb-1 Manual de Misión Médica
+                    p.mb-0 El Manual de Misión Médica incluye un formato para reportar infracciones e incidentes. Su utilización debe articularse con los procedimientos y canales vigentes de la institución y del territorio.
                   .col-sm-auto
                     a.boton.color-acento-botones.text-dark(:href="'https://normograma.supersalud.gov.co/compilacion/docs/pdf/resolucion_minsaludps_4481_2012.pdf'" target="_blank")
                       span Ir al recurso
@@ -532,8 +535,8 @@
               figure
                 img(src="@/assets/curso/tema3/img28.png", data-aos="fade-right").w-md-50.mx-md-auto.ml-25
             .col-lg-6.order-2.order-lg-2.p-4.p-lg-4.mb-3
-              h4 ¿Sabías que?
-              p(data-aos="fade-left").mb-4 Lo invitamos a escuchar el siguiente Pódcast: 
+              //- h4 ¿Sabías que?
+              //- p(data-aos="fade-left").mb-4 Lo invitamos a escuchar el siguiente Pódcast: 
               TarjetaAudio.color-acento-contenido.bg-color-white.mb-0(
                 texto="Decisiones para una atención segura"
                 tiempo
@@ -544,7 +547,7 @@
         .container.h-100
           .row.align-content-center.bg-color-c1.mb-0.p-3.br-15.h-100
             .col-lg-12
-              p.mb-2 Ir al pódcast: «Decisiones para una atención segura» y analice cómo un equipo relaciona valoración, prevención, comunicación y activación de apoyos.
+              p.mb-2 Consulte el pódcast: «Decisiones para una atención segura» y analice cómo un equipo relaciona valoración, prevención, comunicación y activación de apoyos.
               p.mb-0 Al finalizar, identifique una vulnerabilidad, una medida verificable y una condición que exige priorizar la protección. Explique quién debe participar y qué evidencia permitiría comprobar la preparación institucional.
 
     .row.mb-lg-4.mb-4.justify-content-center.align-items-center

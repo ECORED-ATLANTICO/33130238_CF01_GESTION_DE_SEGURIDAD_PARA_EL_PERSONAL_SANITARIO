@@ -8,7 +8,7 @@
     .row.justify-content-center
       .col-lg-12.mb-5.bgs.p-4.brad
         figure
-          img(src="@/assets/curso/sintesis.svg" alt="El componente ormativo Fundamentos y prevención de riesgos de violencia, integra los conceptos, fundamentos y elementos para el tratamiento y prevención de acciones en contra del personal sanitario Tales como amenazas, vulnerabilidades, valoración del riesgo, medidas de protección, rutas de respuesta y desescalación.")
+          img(src="@/assets/curso/sintesis.svg" alt="El componente formativo Fundamentos y prevención del riesgo de violencia, integra los conceptos, fundamentos y elementos para el tratamiento y prevención de acciones en contra del personal sanitario, tales como amenazas, vulnerabilidades, valoración del riesgo, medidas de protección, rutas de respuesta y desescalación.")
       .col-auto
         a.anexo.mb-5(:href="obtenerLink('/downloads/Sintesis.pdf')" target="_blank")
           .anexo__icono
