@@ -52,7 +52,7 @@
           .tarjeta.color-acento-botones--borde.p-4(titulo="Ley 1562 de 2012").align-content-center
             p.mb-0 Modificó el Sistema General de Riesgos Laborales y estableció disposiciones sobre seguridad y salud en el trabajo. Su artículo 1 relaciona este campo con la prevención de lesiones y enfermedades causadas por las condiciones de trabajo y con la protección de la salud de los trabajadores.
           .tarjeta.color-acento-botones--borde.p-4(titulo="Decreto 1072 de 2015").align-content-center
-            p.mb-0 Desarrolla las directrices del Sistema de Gestión de la Seguridad y Salud en el Trabajo —SG-SST—. Para este componente resultan pertinentes las disposiciones sobre identificación de peligros, evaluación y valoración de riesgos, medidas de prevención y control y preparación ante emergencias, contenidas en el capítulo 2.2.4.6.
+            p.mb-0 Desarrolla las directrices del Sistema de Gestión de la Seguridad y Salud en el Trabajo —SG-SST—. Para este componente resultan pertinentes las disposiciones sobre identificación de peligros, evaluación y valoración de riesgos, medidas de prevención y control y preparación ante emergencias.
 
 
     .row.mb-lg-5.mb-4.justify-content-center.align-items-center
@@ -326,24 +326,24 @@
               tbody
                 tr
                   td Agresión
-                  td Violencia verbal o física contra integrantes del equipo de salud
-                  td Integridad física o emocional del personal y continuidad de la atención
+                  td Violencia verbal o física contra integrantes del equipo de salud.
+                  td Integridad física o emocional del personal y continuidad de la atención.
                 tr
                   td Amenaza o intimidación
-                  td Expresiones o conductas dirigidas a generar temor o presión
-                  td Toma de decisiones, percepción de seguridad y desarrollo de la actividad
+                  td Expresiones o conductas dirigidas a generar temor o presión.
+                  td Toma de decisiones, percepción de seguridad y desarrollo de la actividad.
                 tr
                   td Restricción a la movilidad
-                  td Impedimento o condicionamiento para ingresar, salir o desplazarse
-                  td Acceso a pacientes, traslados y actividades extramurales
+                  td Impedimento o condicionamiento para ingresar, salir o desplazarse.
+                  td Acceso a pacientes, traslados y actividades extramurales.
                 tr
                   td Interferencia u obstaculización
-                  td Acciones que dificultan o impiden prestar la atención
-                  td Oportunidad y continuidad del servicio
+                  td Acciones que dificultan o impiden prestar la atención.
+                  td Oportunidad y continuidad del servicio.
                 tr
                   td Afectación de recursos sanitarios
-                  td Interferencia, daño o apropiación de equipos, insumos o medios de transporte
-                  td Capacidad operativa para prestar los servicios
+                  td Interferencia, daño o apropiación de equipos, insumos o medios de transporte.
+                  td Capacidad operativa para prestar los servicios.
 
 
     .row.mb-lg-5.mb-4.justify-content-center.align-items-center
