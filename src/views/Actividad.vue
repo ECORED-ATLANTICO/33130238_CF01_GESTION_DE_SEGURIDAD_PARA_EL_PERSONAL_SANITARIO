@@ -125,7 +125,7 @@ export default {
           mensaje_correcto:
             'Relaciona el riesgo con la posibilidad de daños y con las condiciones que pueden favorecerlos o reducirlos.',
           mensaje_incorrecto:
-            'Revise la diferencia entre riesgo y daño ocurrido. Para valorar el riesgo, necesitas relacionar amenazas, vulnerabilidades, capacidades y contexto.',
+            'Revise la diferencia entre riesgo y daño ocurrido. Para valorar el riesgo, necesita relacionar amenazas, vulnerabilidades, capacidades y contexto.',
         },
         {
           id: 4,
@@ -224,7 +224,7 @@ export default {
           mensaje_correcto:
             '¡Muy bien! Diferencia la falta de verificación de una capacidad de una dificultad comprobada. La escala didáctica no es una prueba clínica.',
           mensaje_incorrecto:
-            'Revise los descriptores: si aún no cuentas con evidencia, corresponde no verificado. No debes suponer una capacidad ni una dificultad.',
+            'Revise los descriptores: si aún no cuenta con evidencia, corresponde no verificado. No debe suponer una capacidad ni una dificultad.',
         },
         {
           id: 7,
@@ -261,7 +261,7 @@ export default {
           mensaje_correcto:
             'Identifica una estrategia de autorregulación que ayuda a revisar interpretaciones y orientar la actuación, sin sustituir las medidas de protección.',
           mensaje_incorrecto:
-            'Reconoce la emoción y contrasta tu interpretación con los hechos. Estas estrategias apoyan la autorregulación; no garantizan la seguridad ni reemplazan el apoyo institucional.',
+            'Reconoce la emoción y contraste su interpretación con los hechos. Estas estrategias apoyan la autorregulación; no garantizan la seguridad ni reemplazan el apoyo institucional.',
         },
         {
           id: 8,
@@ -296,7 +296,7 @@ export default {
           mensaje_correcto:
             '¡Muy bien! Reconoce que la preparación practicada y los apoyos verificados fortalecen la capacidad de respuesta.',
           mensaje_incorrecto:
-            'Distingue entre recursos previstos y capacidades comprobadas. Necesitas verificar el funcionamiento de los apoyos y que el equipo sepa utilizarlos.',
+            'Distingue entre recursos previstos y capacidades comprobadas. Necesita verificar el funcionamiento de los apoyos y que el equipo sepa utilizarlos.',
         },
         {
           id: 9,
@@ -330,7 +330,7 @@ export default {
           mensaje_correcto:
             'Relaciona la identificación y el análisis de las condiciones con el conocimiento del riesgo, que orienta las medidas posteriores.',
           mensaje_incorrecto:
-            'Revisa el propósito de la actuación: al analizar antecedentes y condiciones, fortaleces el conocimiento del riesgo; todavía no estás ejecutando los controles.',
+            'Revise el propósito de la actuación: al analizar antecedentes y condiciones, fortalece el conocimiento del riesgo; todavía no está ejecutando los controles.',
         },
         {
           id: 10,
@@ -363,7 +363,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Muy bien! Diferencias una condición organizacional interna de una condición territorial externa. Ambas influyen en el análisis del riesgo.',
+            '¡Muy bien! Diferencia una condición organizacional interna de una condición territorial externa. Ambas influyen en el análisis del riesgo.',
           mensaje_incorrecto:
             'Revise los contextos: las funciones de apoyo pertenecen a la organización; las restricciones territoriales corresponden a condiciones externas.',
         },
@@ -577,9 +577,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Muy bien! Relaciona la medida con responsables, plazos y evidencia de ejecución. Así puedes identificar resultados y aspectos pendientes.',
+            '¡Muy bien! Relaciona la medida con responsables, plazos y evidencia de ejecución. Así puede identificar resultados y aspectos pendientes.',
           mensaje_incorrecto:
-            'Para comprobar la medida, necesitas saber quién la ejecuta, cuándo debe cumplirla, qué evidencia demuestra el resultado y qué queda pendiente.',
+            'Para comprobar la medida, necesita saber quién la ejecuta, cuándo debe cumplirla, qué evidencia demuestra el resultado y qué queda pendiente.',
         },
         {
           id: 17,
@@ -612,9 +612,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Reconoce que el documento requiere preparación: necesitas conocer las responsabilidades y comprobar que los recursos puedan utilizarse.',
+            'Reconoce que el documento requiere preparación: necesita conocer las responsabilidades y comprobar que los recursos puedan utilizarse.',
           mensaje_incorrecto:
-            'Revise los fundamentos del plan: su existencia no demuestra capacidad de respuesta. Necesitas funciones conocidas, comunicación y recursos disponibles y comprobados.',
+            'Revise los fundamentos del plan: su existencia no demuestra capacidad de respuesta. Necesita funciones conocidas, comunicación y recursos disponibles y comprobados.',
         },
         {
           id: 18,
@@ -684,7 +684,7 @@ export default {
           mensaje_correcto:
             'Selecciona escucha activa y comunicación clara. Su aplicación depende de la seguridad y no implica aceptar amenazas ni garantizar resultados.',
           mensaje_incorrecto:
-            'Revise la desescalación: escucha y comunica lo que conoces y puedes gestionar. Si cambian las condiciones de seguridad, necesitas priorizar la protección.',
+            'Revise la desescalación: escucha y comunica lo que conoces y puedes gestionar. Si cambian las condiciones de seguridad, necesita priorizar la protección.',
         },
         {
           id: 20,
@@ -721,7 +721,7 @@ export default {
           mensaje_correcto:
             '¡Muy bien! Integre el registro, el reporte, el apoyo y la revisión de medidas. Distingue las rutas internas, sanitarias y laborales según corresponda.',
           mensaje_incorrecto:
-            'Revise el seguimiento: necesitas registrar los hechos, reportar por las rutas aplicables, coordinar apoyo y analizar las fallas para fortalecer las medidas.',
+            'Revise el seguimiento: necesita registrar los hechos, reportar por las rutas aplicables, coordinar apoyo y analizar las fallas para fortalecer las medidas.',
         },
       ],
     },

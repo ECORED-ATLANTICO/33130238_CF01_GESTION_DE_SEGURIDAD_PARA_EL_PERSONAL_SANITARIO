@@ -5,7 +5,7 @@
     .titulo-principal.color-acento-contenido
       .titulo-principal__numero
         span 1
-      h1 Fundamentos de la gestión del riesgo
+      h1 Fundamentos de gestión del riesgo
 
     .bg-full-width.bg-fondo-1
       .px-lg-0.py-lg-0.px-0.py-0

@@ -36,7 +36,7 @@ export default {
       {
         nombreRuta: 'tema1',
         numero: '1',
-        titulo: 'Fundamentos de la gestión del riesgo',
+        titulo: 'Fundamentos de gestión del riesgo',
         desarrolloContenidos: true,
         subMenu: [
           {
